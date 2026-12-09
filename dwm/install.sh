@@ -19,7 +19,7 @@ BACKUP="$HOME/.dotfiles-backup-$(date +%Y%m%d-%H%M%S)"
 # pacotes essenciais (o ambiente nao sobe sem eles)
 ESSENCIAIS="dmenu st stow"
 # pacotes opcionais (o ambiente sobe sem eles; falha vira aviso)
-OPCIONAIS="git vim--no_x11 fish starship fastfetch cascadia-code"
+OPCIONAIS="git vim fish starship fastfetch cascadia-code"
 # pacotes stow aplicados no $HOME
 STOW_PACOTES="x11 tmux starship"
 
